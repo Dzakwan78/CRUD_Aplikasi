@@ -19,13 +19,13 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       routes: {
-        '/': (context) => homePage.HomePage(),
-        '/getpage': (context) => GetPage(),
-        '/postpage': (context) => PostPage(),
-        '/putpage': (context) => PutPage(),
-        '/deletepage': (context) => DeletePage(),
-        '/patchpage': (context) => PatchPage(),
-      },
+      '/': (context) => Homepage(),
+      '/getpage': (context) => GetPage(),
+      '/postpage': (context) => Postpage(),
+      '/putpage': (context) => PutPage(),
+      '/deletepage': (context) => DeletePage(),
+      '/patchpage': (context) => PatchPage(),
+    },
       initialRoute: '/',
     );
   }
