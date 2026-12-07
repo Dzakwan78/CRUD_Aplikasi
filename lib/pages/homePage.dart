@@ -38,6 +38,13 @@ class Homepage extends StatelessWidget {
               },
               child: Text('pindah halaman delete Page'),
             ),
+
+              ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/contactlistpage');
+              },
+              child: Text('pindah halaman contact list page'),
+            ),
           ],
         ),
       ),

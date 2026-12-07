@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import 'pages/contactListPage.dart';
 import 'pages/deletePage.dart';
 import 'pages/getPage.dart';
 import 'pages/homePage.dart';
@@ -25,6 +25,7 @@ class MyApp extends StatelessWidget {
       '/putpage': (context) => PutPage(),
       '/deletepage': (context) => DeletePage(),
       '/patchpage': (context) => PatchPage(),
+      '/contactlistpage': (context) => ContactlistPage(),
     },
       initialRoute: '/',
     );
